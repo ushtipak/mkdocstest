@@ -1,0 +1,1 @@
+{"config":{"lang":["en"],"separator":"[\\s\\-]+","pipeline":["stopWordFilter"]},"docs":[{"location":"test/","title":"Test","text":"PythonJavaScriptREST <p><code>python print(\"Hello, Python\")</code></p> <p><code>js console.log(\"Hello, JavaScript\")</code></p> <p><code>GET /hello</code></p>"}]}
