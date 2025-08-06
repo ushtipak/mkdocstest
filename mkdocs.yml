@@ -1,0 +1,9 @@
+theme:
+  name: material
+
+site_name: Taaabs
+
+markdown_extensions:
+  - admonition
+  - pymdownx.tabbed:
+      alternate_style: true
